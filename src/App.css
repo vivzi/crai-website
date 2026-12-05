@@ -6,12 +6,14 @@
   --gold: #FAB95B;
   --nav-blue: #1D3B78;
   --light-blue: #547792;
+  --border-blue: #385AA1;
 }
 
 .landing {
   background-color: var(--blue);
   width: 100%;
   height: 1713px;
+  padding-top: 111px;
 
   display: flex;
   flex-direction: column;
@@ -31,7 +33,7 @@ nav {
   background-color: var(--nav-blue);
   color: var(--gold);
   height: 111px;
-  padding: 20px 12px;
+  padding: 12px 20px;
   width: 100%;
 
   filter: drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.25));
@@ -42,6 +44,8 @@ nav {
   justify-content: space-between;
 
   color: var(--gold);
+
+  position: fixed;
 }
 
 .left-container {
@@ -81,7 +85,7 @@ nav {
   font-size: 30px;
   color: var(--nav-blue);
 
-  padding: 20px 10px;
+  padding: 10px 20px;
   align-items: center;
   display: flex;
   font-weight: 700;
@@ -103,7 +107,7 @@ nav {
   font-size: 30px;
   color: var(--gold);
 
-  padding: 20px 10px;
+  padding: 10px 20px;
   align-items: center;
   display: flex;
   font-weight: 700;
@@ -123,11 +127,14 @@ nav {
 .hero {
   display: flex;
   flex-direction: row;
+  justify-content: space-between;
 
   width: 100%;
   height: 745px;
-  padding: 50px 30px;
+  padding: 30px 50px;
   gap: 50px;
+
+  border-bottom: 1px solid var(--border-blue);
 }
 
 .hero-left {
@@ -135,6 +142,7 @@ nav {
   height: 363px;
 
   font-family: 'Ubuntu', sans-serif;
+  gap: 10px;
 }
 
 .tags {
@@ -154,4 +162,144 @@ nav {
 
   display: flex;
   align-items: center;
+}
+
+.hero-header {
+  font-family: 'Playfair Display', serif;
+  font-size: 58px;
+  color: var(--gold);
+  margin: 0;
+  padding: 0;
+  font-weight: 400;
+}
+
+.hero-description {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 18px;
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+
+.buttons-frame {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  padding: 17px 0px;
+
+}
+
+.primary-button {
+  height: 62px;
+  background-color: var(--gold);
+
+  border-radius: 8px;
+  border: none;
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: 30px;
+  color: var(--blue);
+
+  padding: 10px 20px;
+  align-items: center;
+  display: flex;
+  font-weight: 700;
+}
+
+.primary-button:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.secondary-button {
+  height: 62px;
+  background-color: var(--blue);
+
+  border-radius: 8px;
+  border: 1px solid var(--gold);
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: 30px;
+  color: var(--gold);
+
+  padding: 10px 20px;
+  align-items: center;
+  display: flex;
+  font-weight: 700;
+}
+
+.secondary-button:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.hero-right {
+  width: 446px;
+  height: 685px;
+
+  background: #2A2A2A;
+  border: 1px solid #B79696;
+  border-radius: 8px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.app-navbar {
+  background-color: #38393A;
+  height: 43px;
+  padding: 10px;
+  border-radius: 8px 8px 0px 0px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-navbar-left {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.app-navbar-right {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.app-navbar-center {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  color: #AAABAC;
+  font-weight: 700;
+}
+
+.app-navbar-red {
+  width: 16px;
+  height: 16px;
+  background-color: #FE5F57;
+  border-radius: 50%;
+}
+
+.app-navbar-yellow {
+  width: 16px;
+  height: 16px;
+  background-color: #FEBC2F;
+  border-radius: 50%;
+}
+
+.app-navbar-green {
+  width: 16px;
+  height: 16px;
+  background-color: #65C555;
+  border-radius: 50%;
+}
+
+.invisible-filler-circle {
+  width: 16px;
+  height: 16px;
+  background-color: transparent;
+  border-radius: 50%;
 }
