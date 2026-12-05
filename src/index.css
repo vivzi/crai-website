@@ -1,0 +1,14 @@
+:root { 
+  background-color: var(--nav-blue);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
