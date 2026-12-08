@@ -414,8 +414,6 @@ nav {
   flex-direction: column;
 
   gap: 10px;
-
-  border-bottom: 1px solid var(--border-blue);
 }
 
 .milestones {
@@ -459,4 +457,57 @@ nav {
   padding: 0;
 
   color: var(--text);
+}
+
+/* < FOOTER > */
+
+footer {
+  background-color: var(--nav-blue);
+  min-height: 155px;
+  padding: 20px 30px;
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-header {
+  font-family: 'Lalezar', serif;
+  font-size: 40px;
+  margin: 0;
+  padding: 0;
+
+  color: var(--text);
+}
+
+.footer-description {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 9px;
+  margin: 0;
+  padding: 0;
+
+  color: var(--text);
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.footer-tag {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 13px;
+  margin: 0;
+  padding: 10px;
+  color: var(--text);
+  border: 1px solid var(--text);
 }

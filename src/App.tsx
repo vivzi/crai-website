@@ -1,4 +1,5 @@
 import Navbar from './Navbar.tsx'
+import Footer from './Footer.tsx'
 import './App.css'
 
 function App() {
@@ -91,6 +92,7 @@ function App() {
           </div>
         </div>
       </div>
+      <Footer />
     </main>
   )
 }
