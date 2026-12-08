@@ -38,6 +38,36 @@ function App() {
             </div>
           </div>
         </div>
+        <div className="how-it-works">
+          <div className="how-it-works-top">
+            <p className="hiw-tag">// HOW IT WORKS</p>
+            <p className="hiw-header">Inside the neural network</p>
+            <p className="hiw-description">There are no hard coded strategies nor is there any rule-based deck logic. The same neural network which learnt from its past games is the one that decides every action in a live game.</p>
+          </div>
+          <div className="how-it-works-bottom">
+            <div className="hiw-box">
+              <div className="top-container">
+                <h2 className="hiw-box-header">Observe</h2>
+                <p className="hiw-box-number">01</p>
+              </div>
+              <p className="hiw-box-description">Every frame, the network sees the full game (the towers and their HP, elixir, the current hand and all the positions.) as a compact tensor.</p>
+            </div>
+            <div className="hiw-box">
+              <div className="top-container">
+                <h2 className="hiw-box-header">Act</h2>
+                <p className="hiw-box-number">02</p>
+              </div>
+              <p className="hiw-box-description">The network outputs an action every one-tenth of a second. It decides which card to deploy and where on the grid, balancing pushes, defending towers and resourcefully spending elixir in real time.</p>
+            </div>
+            <div className="hiw-box">
+              <div className="top-container">
+                <h2 className="hiw-box-header">Learn</h2>
+                <p className="hiw-box-number">03</p>
+              </div>
+              <p className="hiw-box-description">The environment rewards tower damage, positive elixir trades and winning. No parameter of the neural network is tuned by hand, it simply plays and learns from each win and loss.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </main>
   )
