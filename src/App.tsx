@@ -41,7 +41,7 @@ function App() {
         <div className="how-it-works">
           <div className="how-it-works-top">
             <p className="hiw-tag">// HOW IT WORKS</p>
-            <p className="hiw-header">Inside the neural network</p>
+            <p className="hiw-header">Inside the neural network.</p>
             <p className="hiw-description">There are no hard coded strategies nor is there any rule-based deck logic. The same neural network which learnt from its past games is the one that decides every action in a live game.</p>
           </div>
           <div className="how-it-works-bottom">
@@ -65,6 +65,28 @@ function App() {
                 <p className="hiw-box-number">03</p>
               </div>
               <p className="hiw-box-description">The environment rewards tower damage, positive elixir trades and winning. No parameter of the neural network is tuned by hand, it simply plays and learns from each win and loss.</p>
+            </div>
+          </div>
+        </div>
+        <div className="roadmap">
+          <p className="hiw-tag">// ROADMAP</p>
+          <p className="hiw-header">Where it's heading.</p>
+          <p className="hiw-description">Three milestones, progress report updated as soon as my GitHub project makes progress.</p>
+          <div className="milestones">
+            <div className="milestone">
+              <p className="milestone-timestamp">NOW</p>
+              <p className="milestone-header">Clash Royale Simulator</p>
+              <p className="milestone-description">Default deck only with controller compatible with a neural network.</p>
+            </div>
+            <div className="milestone">
+              <p className="milestone-timestamp">NEXT</p>
+              <p className="milestone-header">Neural Network Integration</p>
+              <p className="milestone-description">Reinforcement learning with PPO self-play.</p>
+            </div>
+            <div className="milestone">
+              <p className="milestone-timestamp">LATER</p>
+              <p className="milestone-header">OpenCV Game State Translator</p>
+              <p className="milestone-description">Parse the real Clash Royale and convert it into a game state the neural network understands.</p>
             </div>
           </div>
         </div>

@@ -406,3 +406,58 @@ nav {
 
   color: var(--text);
 }
+
+/* < ROADMAP > */
+
+.roadmap {
+  padding: 30px 50px;
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+
+  border-bottom: 1px solid var(--border-blue);
+}
+
+.milestones {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.milestone {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+}
+
+.milestone-timestamp {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 13px;
+  margin: 0;
+  padding: 0;
+
+  color: var(--gold);
+}
+
+.milestone-header {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  margin: 0;
+  padding: 0;
+
+  color: var(--gold);
+}
+
+.milestone-description {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 13px;
+  margin: 0;
+  padding: 0;
+
+  color: var(--text);
+}
