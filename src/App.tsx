@@ -1,5 +1,6 @@
 import Navbar from './Navbar.tsx'
 import Footer from './Footer.tsx'
+import screenshot from './assets/crai-screenshot.png'
 import './App.css'
 
 function App() {
@@ -37,6 +38,7 @@ function App() {
                 <div className="invisible-filler-circle" />
               </div>
             </div>
+            <img className="screenshot" src={screenshot} alt="screenshot" />
           </div>
         </div>
         <div className="how-it-works">
